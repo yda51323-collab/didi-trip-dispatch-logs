@@ -1,0 +1,10 @@
+2026-11-08T09:12:41.338+08:00 INFO  app=滴滴出行-dispatch trace=9f2c1a7e44 order=D20261108001731 driver=8830172 phone=13856286288 attempt=1 upstream=dispatch-router topic=order.dispatch.v4 elapsed=214 status=OK
+2026-11-08T09:12:42.019+08:00 WARN  app=滴滴出行-dispatch trace=9f2c1a7e44 order=D20261108001731 driver=8830172 attempt=1 upstream=eta-service topic=order.eta.v2 elapsed=1932 status=TIMEOUT retry=1
+2026-11-08T09:12:43.775+08:00 INFO  app=滴滴出行-dispatch trace=9f2c1a7e44 order=D20261108001731 driver=8830172 attempt=2 upstream=eta-service topic=order.eta.v2 elapsed=680 status=OK
+2026-11-08T09:13:07.512+08:00 INFO  app=滴滴出行-dispatch trace=b7d04c19af order=D20261108001744 driver=7712046 phone=13907318456 attempt=1 upstream=dispatch-router topic=order.dispatch.v4 elapsed=187 status=OK
+2026-11-08T09:13:31.204+08:00 ERROR app=滴滴出行-dispatch trace=c15e8b03d2 order=D20261108001758 driver=6620591 attempt=1 upstream=driver-pool topic=driver.match.v3 elapsed=3001 status=UPSTREAM_UNAVAILABLE
+2026-11-08T09:13:44.918+08:00 INFO  app=滴滴出行-dispatch trace=c15e8b03d2 order=D20261108001758 driver=6620591 attempt=2 upstream=driver-pool topic=driver.match.v3 elapsed=612 status=OK
+2026-11-08T09:14:02.377+08:00 WARN  app=滴滴出行-dispatch trace=d40a7f6b18 order=D20261108001766 driver=9023374 phone=13711294673 attempt=1 upstream=coupon-svc topic=order.coupon.v2 elapsed=2410 status=TIMEOUT retry=1
+2026-11-08T09:14:19.605+08:00 INFO  app=滴滴出行-dispatch trace=e83b2d90ca order=D20261108001779 driver=5518820 phone=15821903847 attempt=1 upstream=dispatch-router topic=order.dispatch.v4 elapsed=203 status=OK
+2026-11-08T09:14:51.440+08:00 ERROR app=滴滴出行-dispatch trace=f17c60e3b9 order=D20261108001792 driver=7740913 attempt=1 upstream=order-archive topic=order.archive.v1 elapsed=5002 status=UPSTREAM_UNAVAILABLE
+2026-11-08T09:15:12.871+08:00 INFO  app=滴滴出行-dispatch trace=f17c60e3b9 order=D20261108001792 driver=7740913 attempt=2 upstream=order-archive topic=order.archive.v1 elapsed=903 status=OK
